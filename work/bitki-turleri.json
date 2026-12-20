@@ -1,0 +1,26 @@
+{
+  "_aciklama": "Uygulamayla birlikte gelen hazır bitki listesinin örnek verisi. Sulama aralıkları genel ve yaklaşık değerlerdir; kullanıcı her zaman değiştirebilir.",
+  "turler": [
+    { "id": "monstera", "ad": "Deve Tabanı (Monstera)", "latinAd": "Monstera deliciosa", "onerilenAralikGun": 7, "ipucu": "Toprağın üst 2–3 cm'si kuruyunca sulayın." },
+    { "id": "pasa-kilici", "ad": "Paşa Kılıcı", "latinAd": "Dracaena trifasciata", "onerilenAralikGun": 14, "ipucu": "Toprak tamamen kuruduktan sonra sulayın; fazla sudan hoşlanmaz." },
+    { "id": "salon-sarmasigi", "ad": "Salon Sarmaşığı (Pothos)", "latinAd": "Epipremnum aureum", "onerilenAralikGun": 7, "ipucu": "Yapraklar hafifçe sarkınca su zamanı gelmiştir." },
+    { "id": "baris-cicegi", "ad": "Barış Çiçeği", "latinAd": "Spathiphyllum wallisii", "onerilenAralikGun": 5, "ipucu": "Toprağı hafif nemli tutun." },
+    { "id": "zamia", "ad": "Zamia (ZZ Bitkisi)", "latinAd": "Zamioculcas zamiifolia", "onerilenAralikGun": 14, "ipucu": "Kuraklığa dayanıklıdır; az sulama yeterlidir." },
+    { "id": "aloe-vera", "ad": "Aloe Vera", "latinAd": "Aloe vera", "onerilenAralikGun": 14, "ipucu": "Toprak tamamen kuruyunca sulayın." },
+    { "id": "kaktus", "ad": "Kaktüs", "latinAd": "Cactaceae", "onerilenAralikGun": 21, "ipucu": "Kışın sulamayı daha da azaltın." },
+    { "id": "sukulent", "ad": "Sukulent", "latinAd": "Echeveria spp.", "onerilenAralikGun": 10, "ipucu": "Toprak kuruyunca bol ama seyrek sulayın." },
+    { "id": "kaucuk", "ad": "Kauçuk Bitkisi", "latinAd": "Ficus elastica", "onerilenAralikGun": 8, "ipucu": "Üst toprak kuruyunca sulayın." },
+    { "id": "benjamin", "ad": "Benjamin", "latinAd": "Ficus benjamina", "onerilenAralikGun": 7, "ipucu": "Düzenli sulamayı sever, yer değiştirmeyi sevmez." },
+    { "id": "orkide", "ad": "Orkide", "latinAd": "Phalaenopsis spp.", "onerilenAralikGun": 7, "ipucu": "Kökleri gümüşi renge dönünce sulayın." },
+    { "id": "kurdele-cicegi", "ad": "Kurdele Çiçeği", "latinAd": "Chlorophytum comosum", "onerilenAralikGun": 7, "ipucu": "Toprağı hafif nemli tutun." },
+    { "id": "para-agaci", "ad": "Para Ağacı", "latinAd": "Crassula ovata", "onerilenAralikGun": 14, "ipucu": "Sukulenttir; az sulama yeterlidir." },
+    { "id": "difenbahya", "ad": "Difenbahya", "latinAd": "Dieffenbachia seguine", "onerilenAralikGun": 7, "ipucu": "Üst toprak kuruyunca sulayın." },
+    { "id": "antoryum", "ad": "Antoryum", "latinAd": "Anthurium andraeanum", "onerilenAralikGun": 7, "ipucu": "Nemli ortamı sever; toprağı ıslak bırakmayın." },
+    { "id": "begonya", "ad": "Begonya", "latinAd": "Begonia spp.", "onerilenAralikGun": 5, "ipucu": "Yaprakları ıslatmadan dipten sulayın." },
+    { "id": "yukka", "ad": "Yukka", "latinAd": "Yucca elephantipes", "onerilenAralikGun": 12, "ipucu": "Toprak yarıya kadar kuruyunca sulayın." },
+    { "id": "feslegen", "ad": "Fesleğen", "latinAd": "Ocimum basilicum", "onerilenAralikGun": 2, "ipucu": "Toprağı sürekli hafif nemli tutun." },
+    { "id": "biberiye", "ad": "Biberiye", "latinAd": "Salvia rosmarinus", "onerilenAralikGun": 8, "ipucu": "Kuru toprağı tercih eder." },
+    { "id": "ataturk-cicegi", "ad": "Atatürk Çiçeği", "latinAd": "Euphorbia pulcherrima", "onerilenAralikGun": 6, "ipucu": "Üst toprak kuruyunca sulayın." }
+  ],
+  "diger": { "id": "diger", "ad": "Diğer", "onerilenAralikGun": null, "ipucu": "Sulama aralığını gün cinsinden kendiniz girin." }
+}
