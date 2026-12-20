@@ -2,7 +2,7 @@
 
 **SAGE2002 Mobil Programlama – Final Sınavı Teslimi**
 
-**Okul Numarası:** `BURAYA_OKUL_NUMARANI_YAZ`
+**Okul Numarası:** `2030250023`
 
 ---
 
